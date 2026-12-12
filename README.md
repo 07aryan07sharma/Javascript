@@ -43,7 +43,7 @@ My goal is to develop a strong understanding of JavaScript through consistent le
 ## 📂 Repository Structure
 
 ```text
-javascript-learning/
+Javascript/
 │
 ├── 01-Basics/
 ├── 02-Conditionals/
